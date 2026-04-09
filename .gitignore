@@ -1,0 +1,14 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local OAuth issuer JSON for scripts/apply-claude-oauth-cloud-run.sh --file
+oauth-issuer-config.local.json
+.env.local
