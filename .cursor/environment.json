@@ -1,0 +1,17 @@
+{
+  "name": "nanobanana-proxy-mcp",
+  "install": "npm ci",
+  "ports": [
+    {
+      "name": "HTTP service",
+      "port": 8080
+    }
+  ],
+  "terminals": [
+    {
+      "name": "HTTP service",
+      "command": "npm start",
+      "description": "Runs the Express proxy service. Image generation requests require NANOBANANA_API_KEY as a Cursor secret."
+    }
+  ]
+}
