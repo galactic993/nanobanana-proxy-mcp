@@ -1,0 +1,7 @@
+{
+  "workspaceId": "9118151d-1060-43db-97dd-7078e8192d5d",
+  "defaultEnvironment": "dev",
+  "gitBranchToEnvironmentMapping": {
+    "main": "dev"
+  }
+}
