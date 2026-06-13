@@ -12,3 +12,8 @@ wheels/
 # Local OAuth issuer JSON for scripts/apply-claude-oauth-cloud-run.sh --file
 oauth-issuer-config.local.json
 .env.local
+
+# Local secrets (managed via Infisical)
+.env
+.env.*
+!.env.example
